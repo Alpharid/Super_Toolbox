@@ -234,6 +234,7 @@ D:\Super_Toolbox\
 
 ## 11. Historique
 
+- **2026-11-22** — Nouveau script **`scripts/chantiers/chantier_agy.ps1`** (pendant Antigravity `agy` de `chantier.ps1`, avec choix `-Model`, `-Effort`, `-Auto`, sans toucher au script Claude) et ajout des projets **24_7** (`C:\24_7`) et **Trust_Me_Bro** (`C:\Trust_Me_Bro`) dans `heimdall/projects.json` et `INDEX.md`.
 - **2026-11-11** — Nouveau guide **`guides/code-sobre.md`** : les règles utiles de Ponytail (`DietrichGebert/ponytail`, MIT) reprises **sans installer le plugin** (gain mesuré par JetBrains : −10 % de coût, pas −22 %), avec un tableau « quand appliquer / quand non » (pleine dose sur bugs et outils, jamais sur le ressenti de jeu, la DA ni les garde-fous du matériel). Liens dans `INDEX.md`, `guides/README.md`, `economiser-tokens-et-gpu.md`.
 - **2026-11-10** — Nouveau domaine Heimdall **`auto-diag`** (OBD, CAN, UDS, GMLAN : sources dans `heimdall/sources.json`, rapport `heimdall/reports/2026-11-10-auto-diag.md`) et nouveau projet **Valisa** (`C:\Valisa`) dans `heimdall/projects.json`.
 - **2026-11-08** — **Les pistes de la méthode, faites** (chantier `methode-pistes` de Guardians) : `scripts/claude_api/` (le client de

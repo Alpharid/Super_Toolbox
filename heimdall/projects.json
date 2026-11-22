@@ -534,6 +534,60 @@
         "Nuitka --onefile pour l'exe portable",
         "OBDex pour les descriptions de codes"
       ]
+    },
+    "24_7": {
+      "chemin": "C:\\24_7",
+      "resume": "24/7 : friendslop d'horreur coop 1-4 en die-and-retry (Godot 4.7) ; tenir une supérette trop belle au milieu d'un désert vide, servir des clients étranges sans se tromper et repérer (caisse + CCTV) ceux qui viennent pour tuer. Contrat d'une semaine + mode infini.",
+      "domaines": [
+        "godot",
+        "physique-netcode",
+        "creation-assets",
+        "ia-agents",
+        "qa-playtest"
+      ],
+      "outils_kit": [
+        "netfox — synchro coop 1-4 sous Godot 4.7",
+        "beehave / limboai — routines et états des clients étranges",
+        "Hyperbole (hyperbole/) — playtest automatisé (taux de survie, lisibilité des indices, équilibre des nuits)",
+        "Pages de décisions — arbitrages DA et clients",
+        "Atelier IA + musique de jeu — moodboards, bruitages ambiants"
+      ],
+      "guide": "guides/creer-des-assets.md",
+      "manques": [
+        "chat vocal de proximité Godot 4.7 léger (WebRTC / Opus / Steam Audio)",
+        "pipeline CCTV multi-SubViewport performant en coop (faible coût GPU)",
+        "direction artistique à trancher sur moodboard (stylisé grinçant vs VHS/PSX vs réaliste uncanny)"
+      ],
+      "pistes": [
+        "Hyperbole → tester la courbe d'apprentissage die-and-retry (morts par client, taux de faux positifs CCTV)",
+        "limbo_console + gdtoolkit pour le prototypage rapide Godot 4.7"
+      ]
+    },
+    "Trust_Me_Bro": {
+      "chemin": "C:\\Trust_Me_Bro",
+      "resume": "Trust Me Bro : friendslop coop 3 joueurs FPS 3D (Godot 4.7) — un aveugle, un sourd, un muet, infos asymétriques et actions synchronisées en temps réel sur une anthologie de situations d'urgence (désamorçage, évasion, fuite, braquage).",
+      "domaines": [
+        "godot",
+        "physique-netcode",
+        "creation-assets",
+        "qa-playtest"
+      ],
+      "outils_kit": [
+        "netfox — synchro temps réel à 3 joueurs sous Godot 4.7",
+        "Hyperbole (hyperbole/) — simulation de chaînes de transmission d'infos et timings temps réel",
+        "Pages de décisions — arbitrages scénarios et handicaps",
+        "Musique de jeu / MOSS-SoundEffect — design sonore spatial critique pour le joueur aveugle"
+      ],
+      "guide": "guides/creer-des-assets.md",
+      "manques": [
+        "VoIP intégré Godot 4.7 avec filtres DSP par rôle (coupure micro muet, coupure audio sourd, piste future voix inversée/acouphènes)",
+        "audio spatial 3D haute précision (Steam Audio / HRTF sous Godot 4.7) pour le joueur aveugle",
+        "système d'animations/gestes de mains expressifs en FPS (mime du joueur muet)"
+      ],
+      "pistes": [
+        "Steam Audio (GDExtension Godot) → HRTF et occlusion réaliste pour l'aveugle",
+        "GodotIK → gestes expressifs et pointage du joueur muet"
+      ]
     }
   }
 }
